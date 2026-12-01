@@ -1,0 +1,54 @@
+=== [gen9championsbssregmc] Team 4 - Mega Charizard Y Balanced ===
+Charizard @ Charizardite Y
+Ability: Blaze
+Level: 50
+Modest Nature
+- Weather Ball
+- Heat Wave
+- Solar Beam
+- Protect
+
+Kingambit @ Chople Berry
+Ability: Defiant
+Level: 50
+Adamant Nature
+- Kowtow Cleave
+- Iron Head
+- Sucker Punch
+- Protect
+
+Sneasler @ White Herb
+Ability: Unburden
+Level: 50
+Adamant Nature
+- Close Combat
+- Dire Claw
+- Fake Out
+- Protect
+
+Froslass @ Froslassite
+Ability: Snow Cloak
+Level: 50
+Modest Nature
+- Shadow Ball
+- Blizzard
+- Aurora Veil
+- Protect
+
+Dragonite @ Life Orb
+Ability: Inner Focus
+Level: 50
+Adamant Nature
+- Dragon Claw
+- Superpower
+- Tailwind
+- Extreme Speed
+
+Garchomp @ Sitrus Berry
+Ability: Rough Skin
+Level: 50
+Adamant Nature
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Protect

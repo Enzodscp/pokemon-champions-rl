@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Serveur Showdown (cloné par start_server.sh)
+pokemon-showdown/
+
+# Modèles entraînés, checkpoints et archives de versions (trop lourds pour git)
+models/
+*.zip
+
+# Logs de combats
+logs/
+
+# Anciennes copies du projet
+pokemon-champions-rl/
+pokemon-champions-rl-v3-teams/
+*- Copie*

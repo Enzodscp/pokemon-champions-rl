@@ -1,0 +1,54 @@
+=== [gen9championsbssregmc] Team 4 - Mega Charizard Y Balanced ===
+Pelipper @ Sitrus Berry
+Ability: Drizzle
+Level: 50
+Modest Nature
+- Weather Ball
+- Hurricane
+- Tailwind
+- Wide Guard
+
+Venusaur @ Focus Sash
+Ability: Chlorophyll
+Level: 50
+Modest Nature
+- Leaf Storm
+- Sludge Bomb
+- Sleep Powder
+- Protect
+
+Annihilape @ Choice Scarf
+Ability: Defiant
+Level: 50
+Jolly Nature
+- Close Combat
+- Shadow Claw
+- Bulldoze
+- Rock Slide
+
+Garchomp @ Garchompite Z
+Ability: Rough Skin
+Level: 50
+Jolly Nature
+- Draco Meteor
+- Stomping Tantrum
+- Rock Slide
+- Protect
+
+Archaludon @ Leftovers
+Ability: Stamina
+Level: 50
+Bold Nature
+- Draco Meteor
+- Flash Cannon
+- Protect
+- Electro Shot
+
+Charizard @ Charizardite Y
+Ability: Blaze
+Level: 50
+Modest Nature
+- Heat Wave
+- Weather Ball
+- Ancient Power
+- Protect

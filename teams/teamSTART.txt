@@ -1,0 +1,54 @@
+=== [gen9championsbssregmc] Team 4 - Mega Charizard Y Balanced ===
+Mamoswine @ Focus Sash
+Ability: Oblivious
+EVs: 32 HP / 32 Atk / 2 Spe
+Adamant Nature
+- Protect
+- Icicle Crash
+- Earthquake
+- Ice Shard
+
+Toxapex @ Leftovers
+Ability: Regenerator
+EVs: 32 HP / 25 Def / 9 SpD
+Bold Nature
+- Baneful Bunker
+- Infestation
+- Toxic
+- Wide Guard
+
+Sneasler @ White Herb
+Ability: Unburden
+EVs: 32 Atk / 2 SpD / 32 Spe
+Jolly Nature
+- Protect
+- Close Combat
+- Fake Out
+- Dire Claw
+
+Hydreigon @ Choice Scarf
+Ability: Levitate
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Dark Pulse
+- Earth Power
+- Snarl
+- Draco Meteor
+
+Charizard @ Charizardite Y
+Ability: Drought
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Protect
+- Heat Wave
+- Solar Beam
+- Weather Ball
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+EVs: 32 HP / 2 Def / 32 SpD
+Careful Nature
+- Fake Out
+- Parting Shot
+- Flare Blitz
+- Throat Chop

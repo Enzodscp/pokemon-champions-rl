@@ -1,0 +1,59 @@
+Mawile @ Mawilite  
+Ability: Intimidate  
+Level: 50  
+EVs: 32 HP / 32 Atk / 2 SpD  
+Adamant Nature  
+- Play Rough  
+- Fire Fang  
+- Sucker Punch  
+- Swords Dance  
+
+Archaludon @ Sitrus Berry  
+Ability: Stamina  
+Level: 50  
+EVs: 26 HP / 32 Def / 8 Spe  
+Modest Nature  
+- Draco Meteor  
+- Flash Cannon  
+- Thunderbolt  
+- Stealth Rock  
+
+Meganium @ Meganiumite  
+Ability: Overgrow  
+Level: 50  
+EVs: 32 HP / 32 SpA / 2 Spe  
+Modest Nature  
+- Synthesis  
+- Solar Beam  
+- Weather Ball  
+- Dazzling Gleam  
+
+Basculegion (M) @ Choice Scarf  
+Ability: Adaptability  
+Level: 50  
+EVs: 2 HP / 32 Atk / 32 Spe  
+Jolly Nature  
+- Last Respects  
+- Wave Crash  
+- Aqua Jet  
+- Flip Turn  
+
+Baxcalibur @ Focus Sash  
+Ability: Thermal Exchange  
+Level: 50  
+EVs: 32 Atk / 2 Def / 32 Spe  
+Jolly Nature  
+- Glaive Rush  
+- Icicle Crash  
+- Earthquake  
+- Dragon Dance  
+
+Rotom-Wash @ Leftovers  
+Ability: Levitate  
+Level: 50  
+EVs: 32 HP / 27 Def / 7 Spe  
+Bold Nature  
+- Hydro Pump  
+- Volt Switch  
+- Will-O-Wisp  
+- Pain Split  

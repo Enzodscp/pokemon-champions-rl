@@ -1,0 +1,55 @@
+=== [gen9championsbssregmc] Team 4 - Mega Charizard Y Balanced ===
+
+Sneasler @ White Herb
+Ability: Unburden
+Level: 50
+Adamant Nature
+- Protect
+- Close Combat
+- Gunk Shot
+- Fake Out
+
+Rillaboom @ Miracle Seed
+Ability: Grassy Surge
+Level: 50
+Adamant Nature
+- Fake Out
+- Grassy Glide
+- Wood Hammer
+- Protect
+
+Gholdengo @ Choice Scarf
+Ability: Good as Gold
+Level: 50
+Modest Nature
+- Flash Cannon
+- Shadow Ball
+- Make It Rain
+- Power Gem
+
+Charizard @ Charizardite Y
+Ability: Drought
+Level: 50
+Timid Nature
+- Heat Wave
+- Weather Ball
+- Ancient Power
+- Protect
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 50
+Timid Nature
+- Hyper Voice
+- Protect
+- Tailwind
+- Draco Meteor
+
+Weavile @ Focus Sash
+Ability: Pickpocket
+Level: 50
+Jolly Nature
+- Protect
+- Ice Shard
+- Knock Off
+- Ice Spinner

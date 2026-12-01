@@ -1,0 +1,54 @@
+=== [gen9championsbssregmc] Team 1 - Mega Charizard Y Balanced ===
+Charizard @ Charizardite Y
+Ability: Blaze
+EVs: 2 HP / 32 SpA / 32 Spe
+Modest Nature
+- Flamethrower
+- Solar Beam
+- Dragon Pulse
+- Roost
+
+Hippowdon @ Leftovers
+Ability: Sand Stream
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Stealth Rock
+- Earthquake
+- Slack Off
+- Yawn
+
+Basculegion @ Choice Scarf
+Ability: Adaptability
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Wave Crash
+- Last Respects
+- Aqua Jet
+- Flip Turn
+
+Garchomp @ Focus Sash
+Ability: Rough Skin
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Earthquake
+- Outrage
+- Swords Dance
+- Stealth Rock
+
+Golisopod @ Sitrus Berry
+Ability: Emergency Exit
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- First Impression
+- Liquidation
+- Aqua Jet
+- Sucker Punch
+
+Hydreigon @ Life Orb
+Ability: Levitate
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Draco Meteor
+- Dark Pulse
+- Flamethrower
+- Nasty Plot

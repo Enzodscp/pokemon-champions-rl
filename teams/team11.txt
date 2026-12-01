@@ -1,0 +1,53 @@
+Baxcalibur @ Baxcalibrite  
+Ability: Thermal Exchange  
+EVs: 32 HP / 32 Atk  
+Adamant Nature  
+- Earthquake  
+- Icicle Crash  
+- Iron Head  
+- Glaive Rush  
+
+Ninetales-Alola @ Light Clay  
+Ability: Snow Warning  
+EVs: 2 HP / 32 SpA / 32 Spe  
+Timid Nature  
+- Aurora Veil  
+- Freeze-Dry  
+- Encore  
+- Moonblast  
+
+Golisopod @ Golisopite  
+Ability: Emergency Exit  
+EVs: 32 HP / 32 Atk  
+Adamant Nature  
+- Leech Life  
+- Liquidation  
+- First Impression  
+- Iron Head  
+
+Rotom-Wash @ Leftovers  
+Ability: Levitate  
+EVs: 32 HP / 16 Def / 18 SpD  
+Bold Nature  
+- Volt Switch  
+- Will-O-Wisp  
+- Hydro Pump  
+- Thunder  
+
+Pelipper @ Sitrus Berry  
+Ability: Drizzle  
+EVs: 26 HP / 18 SpA / 20 SpD  
+Calm Nature  
+- Hurricane  
+- Weather Ball  
+- Roost  
+- U-turn  
+
+Cinderace @ Life Orb  
+Ability: Libero  
+EVs: 32 Atk / 32 Spe  
+Naive Nature  
+- Zen Headbutt  
+- Pyro Ball  
+- U-turn  
+- Sucker Punch  

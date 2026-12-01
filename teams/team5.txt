@@ -1,0 +1,54 @@
+=== [gen9championsbssregmc] Team 4 - Mega Charizard Y Balanced ===
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 50
+Hasty Nature
+- Hyper Voice
+- Double-Edge
+- Tailwind
+- Protect
+
+Raichu @ Raichunite Y
+Ability: Lightning Rod
+Level: 50
+Timid Nature
+- Zap Cannon
+- Encore
+- Fake Out
+- Protect
+
+Sylveon @ Fairy Feather
+Ability: Pixilate
+Level: 50
+Modest Nature
+- Hyper Voice
+- Hyper Beam
+- Quick Attack
+- Detect
+
+Basculegion @ Focus Sash
+Ability: Adaptability
+Level: 50
+Jolly Nature
+- Liquidation
+- Last Respects
+- Aqua Jet
+- Protect
+
+Kingambit @ Chople Berry
+Ability: Defiant
+Level: 50
+Adamant Nature
+- Kowtow Cleave
+- Iron Head
+- Low Kick
+- Sucker Punch
+
+Incineroar @ Life Orb
+Ability: Intimidate
+Level: 50
+Adamant Nature
+- Fake Out
+- Flare Blitz
+- Darkest Lariat
+- Close Combat
